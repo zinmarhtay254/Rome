@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Roman Buildings — Debug Version</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="css/animate.css">
+  <style>
+    /* Basic styles (same as before) */
+    .myImg {
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.3s;
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+    .myImg:hover { opacity: 0.8; }
+
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 9999;
+      padding-top: 90px;
+      left: 0; top: 0;
+      width: 100%; height: 100%;
+      background-color: rgba(0,0,0,0.9);
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Use flex to center */
+    .modal-inner {
+      position: relative;
+      width: 90%;
+      max-width: 900px;
+      margin: auto;
+      text-align: center;
+    }
+
+    .modal-content {
+      width: 100%;
+      height: auto;
+      max-height: 80vh;
+      object-fit: contain;
+      display: block;
+      margin: 0 auto;
+    }
+
+    #caption {
+      color: #ddd;
+      margin-top: 12px;
+      font-size: 16px;
+      min-height: 1.2em;
+    }
+
+    .close {
+      position: absolute;
+      top: -10px;
+      right: -10px;
+      background: transparent;
+      color: #fff;
+      font-size: 40px;
+      font-weight: 700;
+      border: none;
+      cursor: pointer;
+      padding: 6px 10px;
+    }
+    .close:hover { color: #bbb; }
+
+    /* small helper for debug message visible on page */
+    #debugLog {
+      position: fixed;
+      left: 8px;
+      bottom: 8px;
+      background: rgba(0,0,0,0.6);
+      color: #fff;
+      padding: 6px 10px;
+      border-radius: 6px;
+      font-size: 12px;
+      z-index: 10000;
+      max-width: 45%;
+      display: none; /* enabled by JS if debug on */
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">Rome <i class="fa-solid fa-building-columns"></i></h1>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>ကိုလိုစီယမ် (Colosseum)</h2>
+      <img class="myImg building-img" src="../Rome_Colosseum.jpg" alt="Colosseum — Colosseum, Rome">
+    </section>
+
+    <section>
+      <h2>ပန်သီယွန် (Pantheon)</h2>
+      <img class="myImg building-img" src="../pantheon ppt.png" alt="Pantheon — Pantheon, Rome">
+    </section>
+
+    <section>
+      <h2>ဘာဆီလီကာ (Basilica)</h2>
+      <img class="myImg building-img" src="../Petersdom_von_Engelsburg_gesehen_crop.jpg" alt="Basilica — Example">
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Rome Website</p>
+  </footer>
+
+  <!-- Modal -->
+  <div id="myModal" class="modal" aria-hidden="true">
+    <div class="modal-inner" role="dialog" aria-modal="true" aria-label="Image viewer">
+      <button class="close" aria-label="Close">&times;</button>
+      <img id="img01" class="modal-content" src="" alt="">
+      <div id="caption"></div>
+    </div>
+  </div>
+
+  <div id="debugLog"></div>
+
+  <!-- Script: wrapped in DOMContentLoaded for safety -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const debugLog = document.getElementById('debugLog');
+
+      function dbg(msg, showOnPage = false) {
+        console.log('[IMG-MODAL] ' + msg);
+        if (showOnPage) {
+          debugLog.style.display = 'block';
+          debugLog.textContent = msg;
+        }
+      }
+
+      const modal = document.getElementById('myModal');
+      const modalImg = document.getElementById('img01');
+      const caption = document.getElementById('caption');
+      const closeBtn = modal.querySelector('.close');
+
+      // grab all images with class "myImg"
+      const images = document.querySelectorAll('.myImg');
+
+      if (!images || images.length === 0) {
+        dbg('No images found with class ".myImg". Make sure your <img> elements have class="myImg".', true);
+        return;
+      }
+
+      dbg('Found ' + images.length + ' image(s). Attaching click listeners.');
+
+      images.forEach(img => {
+        // ensure alt text exists
+        if (!img.alt) img.alt = '';
+
+        img.style.touchAction = 'manipulation'; // improve mobile tapping
+        img.addEventListener('click', function (e) {
+          dbg('Image clicked: ' + (this.src || this.getAttribute('src')));
+          modal.style.display = 'flex';
+          modal.setAttribute('aria-hidden', 'false');
+          modalImg.src = this.src || this.getAttribute('src');
+          modalImg.alt = this.alt || '';
+          caption.textContent = this.alt || '';
+          // prevent page from scrolling on mobile when modal open
+          document.documentElement.style.overflow = 'hidden';
+        });
+      });
+
+      // close handlers
+      function closeModal() {
+        modal.style.display = 'none';
+        modal.setAttribute('aria-hidden', 'true');
+        modalImg.src = '';
+        caption.textContent = '';
+        document.documentElement.style.overflow = '';
+        dbg('Modal closed.');
+      }
+
+      closeBtn.addEventListener('click', closeModal);
+
+      // click outside the image to close
+      modal.addEventListener('click', function (e) {
+        // if click target is the modal background (not the image or inner content) -> close
+        if (e.target === modal) closeModal();
+      });
+
+      // ESC key to close
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && modal.style.display === 'flex') {
+          closeModal();
+        }
+      });
+
+      dbg('Image modal ready.', false);
+    });
+  </script>
+</body>
+</html>

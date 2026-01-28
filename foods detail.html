@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Roman Foods</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+</head>
+<style>
+  
+#myImg, #myImg2 {
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#myImg:hover, #myImg2:hover {opacity: 0.7;}
+
+    /* The Modal (background) */
+.modal {
+  display: none; /* Hidden by default */
+  position: fixed; /* Stay in place */
+  z-index: 1; /* Sit on top */
+  padding-top: 100px; /* Location of the box */
+  left: 0;
+  top: 0;
+  width: 100%; /* Full width */
+  height: 100%; /* Full height */
+  overflow: auto; /* Enable scroll if needed */
+  background-color: rgb(0,0,0); /* Fallback color */
+  background-color: rgba(0,0,0,0.9); /* Black w/ opacity */
+}
+
+/* Modal Content (image) */
+.modal-content {
+  margin: auto;
+  display: block;
+  width: 80%;
+  max-width: 350px;
+}
+
+/* Caption of Modal Image */
+#caption {
+  margin: auto;
+  display: block;
+  width: 80%;
+  max-width: 700px;
+  text-align: center;
+  color: #ccc;
+  padding: 10px 0;
+  height: 150px;
+}
+
+/* Add Animation */
+.modal-content, #caption {  
+  -webkit-animation-name: zoom;
+  -webkit-animation-duration: 0.6s;
+  animation-name: zoom;
+  animation-duration: 0.6s;
+}
+
+@-webkit-keyframes zoom {
+  from {-webkit-transform:scale(0)} 
+  to {-webkit-transform:scale(1)}
+}
+
+@keyframes zoom {
+  from {transform:scale(0)} 
+  to {transform:scale(1)}
+}
+
+/* The Close Button */
+.close {
+  position: absolute;
+  top: 100px;
+  right: 35px;
+  color: #f1f1f1;
+  font-size: 40px;
+  font-weight: bold;
+  transition: 0.3s; 
+}
+
+.close:hover,
+.close:focus {
+  color: #bbb;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.content-box {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    line-height: 1.7;
+}
+</style>
+<body>
+  <!-- Top navbar   -->
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">Rome <i class="fa-solid fa-building-columns"></i></h1>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#kings">Kings</a></li>
+        <li><a href="index.html#buildings">Buildings</a></li>
+        <li><a href="index.html#foods" style="color: #ffd27f;">Foods</a></li>
+        <li><a href="./exercise.html">Exercise</a></li>
+        <li><a href="./objective.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero hero-small" style="background-image: url('../The\ Roman\ Monarchy\ Period.avif');">
+    <div class="hero-text">
+      <h2>ရောမရှိအစားအသောက်များ</h2>
+      <p>ရှေးဟောင်းရောမလူမျိုးတို့၏ ပုံမှန်အစားအသောက်သည် ဂျုံ (ဂျုံယာဂု သို့မဟုတ် ပေါင်မုန့်ပုံစံဖြင့်)၊ ပဲအမျိုးမျိုး နှင့် ဟင်းသီးဟင်းရွက်များဖြင့် ပြုလုပ်ထားသည်။</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <!-- Back link -->
+    <div class="breadcrumb">
+      <a href="index.html" class="back-btn"><i class="fa-solid fa-arrow-left"></i> နောက်သို့ </a>
+    </div>
+
+    <!-- Detail card: image + summary -->
+    <section class="detail-card ">
+        
+        <h2 class="title">ပါစတာ(Pasta)</h2>
+        <div class="underline">
+          <img src="../kanote_line_under_text.png" alt="" class="kanote">
+        </div>
+      <div class="container">
+
+        <div class="row">
+          <div class="col-12 col-md-6 building-title">
+            <img id="myImg" src="../pasta spaghetti.jpg" width="800px" class="building-img" alt="ပါစတာ(Pasta)">
+            <p><b>"စတင်တွေ့ရှိချိန်"</b> <br> Pasta ဟာ အီတလီရဲ့ ယဉ်ကျေးမှုနှင့် အစားအစာသမိုင်းမှာ အလွန်အရေးကြီးပါတယ်။ ဒေသတစ်ခုနဲ့တစ်ခု Pasta ပုံစံနဲ့ ချက်ပြုတ်နည်းတွေ ကွာခြားပေမယ့် အားလုံးရဲ့ အဓိကအစားအစာ ဖြစ်ပါတယ်။</p>
+        </div>
+
+        <div class="col-12 col-md-6">
+        
+          <div class="content-box">
+            <p>
+                 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <b>ရှေးဟောင်းရောမလူမျိုးတို့၏ ပုံမှန်အစားအသောက်သည် ဂျုံ (ဂျုံယာဂု သို့မဟုတ် ပေါင်မုန့်ပုံစံဖြင့်)၊ ပဲအမျိုးမျိုး နှင့် ဟင်းသီးဟင်းရွက်များဖြင့် ပြုလုပ်ထားသည်။
+            </p>
+
+            <h3>တည်နေရာ</h3>
+            <ul>
+                <li>အီတလီနိုင်ငံ (ယနေ့ခေတ် ခေါက်ဆွဲ၏ မူလပုံစံ)။ သို့သော်လည်း ရှေးဟောင်းတရုတ် နှင့် ဂရိ တို့တွင်လည်း ဂျုံမှုန့်ဖြင့်ပြုလုပ်သော အလားတူအစားအစာများ ရှိခဲ့သည်။</li>
+            </ul>
+
+            <h3>ပါဝင်ပစ္စည်း</h3>
+            <ul>
+                <li>ဂျုံမှုန့်  နှင့် ရေ (ကြိုက်နှစ်သက်လျှင် ကြက်ဥ နိုင်သည်)။</li>
+            </ul>
+
+            <h3>ထူးခြားချက်</h3>
+            <ul>
+                <li>အခြောက်ခံနိုင်ခြင်း၊ ရေခဲသေတ္တာ မပေါ်ခင်ကတည်းက သိုလှောင်ရလွယ်ကူသည့် အခြောက်ခံထားသော ခေါက်ဆွဲများ ထုတ်လုပ်မှု (အေဒီ ၁၂ ရာစု၊ စစ္စလီကျွန်း) မှာ စတင်ထွန်းကားခဲ့သည်။</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    
+    <section class="detail-card ">
+        
+      <h2 class="title">ပီဇာ(Pizza)</h2>
+      <div class="underline">
+        <img src="../kanote_line_under_text.png" alt="" class="kanote">
+      </div>
+    <div class="container">
+
+      <div class="row">
+        <div class="col-12 col-md-6 building-title">
+            <img id="myImg2" src="../pizza.webp" width="800px" class="building-img" alt="ပီဇာ(Pizza)">
+          <p><b>"စတင်တွေ့ရှိချိန်"</b> <br> ပီဇာသည် ၁၈ ရာစုနှောင်းပိုင်းမှစ၍ အီတလီ၊ နာပိုလီ (Naples) တွင် တွေ့ရှိခဲ့သည်။</p>
+      </div>
+
+      <div class="col-12 col-md-6">
+      
+        <div class="content-box">
+          <p>
+               &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <b>ပီဇာ (Pizza)</b> သည် ရှေးဟောင်းရောမခေတ်ကတည်းက စားသုံးခဲ့သော မုန့်ပြားများ (flatbreads) မှ ဆင်းသက်လာသော်လည်း၊ ယနေ့ခေတ်ပုံစံ **ခရမ်းချဉ်သီးနှင့် ချိစ်ပါသော ပီဇာ** သည် ၁၈ ရာစုမှ စတင်ခဲ့သည်။
+          </p>
+
+          <h3>တည်နေရာ</h3>
+          <ul>
+              <li>အီတလီနိုင်ငံ၊ နာပိုလီ (Naples) မြို့ သည် ခေတ်သစ်ပီဇာ၏ မူလဇာစ်မြစ်ဖြစ်သည်။</li>
+          </ul>
+
+          <h3>ပါဝင်ပစ္စည်း</h3>
+          <ul>
+              <li>ဂျုံမှုန့်၊ ရေ၊ တဆေး (Yeast)၊ ဆား (မုန့်သားအတွက်)။ ခေတ်သစ်ပီဇာတွင် ခရမ်းချဉ်သီးဆော့စ် နှင့် Mozzarella (မို့ဇ်ဇာရဲလား) ချိစ်တို့ကို အသုံးပြုသည်။</li>
+          </ul>
+
+          <h3>ထူးခြားချက်</h3>
+          <ul>
+              <li>**Pizza Margherita:** ၁၈၈၉ ခုနှစ်တွင် အီတလီဘုရင်မ Margherita ကို ဂုဏ်ပြုသည့်အနေဖြင့် အီတလီအလံအရောင် (အစိမ်း-ဟင်းရွက်၊ အဖြူ-ချိစ်၊ အနီ-ခရမ်းချဉ်သီး) ဖြင့် ဖန်တီးခဲ့သော ပီဇာဖြစ်သည်။</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <section class="detail-card ">
+        
+    <h2 class="title">ဂျယ်လာတို(Gelato)</h2>
+    <div class="underline">
+      <img  src="../kanote_line_under_text.png" alt="" class="kanote">
+    </div>
+  <div class="container">
+
+    <div class="row">
+      <div class="col-12 col-md-6 building-title">
+            <img id="myImg3" src="../gelato.jpg" width="800px" class="building-img" alt="ဂျယ်လာတို(Gelato)">
+        <p><b>"စတင်တွေ့ရှိချိန်"</b> <br> အေဒီ ၁၆ ရာစု၊ ဖလောရင့်စ်မြို့ (ပန်းပုဆရာ Bernardo Buontalenti မှစတင်ခဲ့သည်)</p>
+    </div>
+
+    <div class="col-12 col-md-6">
+    
+      <div class="content-box">
+        <p>
+             &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <b>ဂျယ်လာတို (Gelato)</b> သည် အီတလီ၏ ရေခဲမုန့်ပုံစံဖြစ်ပြီး၊ ရှေးခေတ်ရောမနှင့် ဂရိတို့ စားသုံးခဲ့သော **ရေခဲ-အသီးအနှံပွဲများ** မှ ဆင်းသက်လာသည်။ (Gelato သည် အီတလီလို "အေးခဲထားသော" ဟု အဓိပ္ပာယ်ရသည်။)
+        </p>
+
+        <h3>တည်နေရာ</h3>
+        <ul>
+            <li>အီတလီနိုင်ငံ၊ ဖလောရင့်စ် (Florence) မြို့သည် ခေတ်သစ် Gelato ၏ မူလဇာစ်မြစ်ဖြစ်သည်။</li>
+        </ul>
+
+        <h3>ပါဝင်ပစ္စည်း</h3>
+        <ul>
+            <li>နို့ (Milk)၊ သကြား၊ နှင့် သဘာဝ အရသာများ (ဥပမာ- သစ်သီး သို့မဟုတ် အခွံမာသီးများ)။ ရေခဲမုန့် (Ice Cream) ထက် မလိုင်ပါဝင်မှု နည်းပြီး ရေနည်းနည်းသာ ထည့်ထားသည်**။</li>
+        </ul>
+
+        <h3>ထူးခြားချက်</h3>
+        <ul>
+            
+          <li>အေးခဲမှု နည်းခြင်း: Gelato ကို Ice Cream ထက် အပူချိန်ပိုမြင့် စွာ စားသုံးသောကြောင့် ၎င်း၏ အရသာကို ပိုမိုပြင်းထန်စွာ ခံစားရစေသည်။</li>
+        
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- Legacy -->
+  </main>
+
+  <footer>
+    <p>© 2025 Rome Website | Made by Mg Phyo Thura Tun (Kan Zun Ahin Private High School, Myeik)</p>
+  </footer>
+
+  
+<div id="myModal" class="modal">
+  <span class="close">&times;</span>
+  <img class="modal-content" id="img01">
+  <div id="caption"></div>
+</div>  
+
+  
+<script>
+// Get the modal
+var modal = document.getElementById("myModal");
+
+// Get the image and insert it inside the modal - use its "alt" text as a caption
+var img = document.getElementById("myImg");
+var modalImg = document.getElementById("img01");
+var captionText = document.getElementById("caption");
+img.onclick = function(){
+  modal.style.display = "block";
+  modalImg.src = this.src;
+  captionText.innerHTML = this.alt;
+}
+
+// Get the <span> element that closes the modal
+var span = document.getElementsByClassName("close")[0];
+
+// When the user clicks on <span> (x), close the modal
+span.onclick = function() { 
+  modal.style.display = "none";
+}
+</script>
+
+
+<script>
+  // Get the modal
+  var modal = document.getElementById("myModal");
+  
+  // Get the image and insert it inside the modal - use its "alt" text as a caption
+  var img = document.getElementById("myImg2");
+  var modalImg = document.getElementById("img01");
+  var captionText = document.getElementById("caption");
+  img.onclick = function(){
+    modal.style.display = "block";
+    modalImg.src = this.src;
+    captionText.innerHTML = this.alt;
+  }
+  
+  // Get the <span> element that closes the modal
+  var span = document.getElementsByClassName("close")[0];
+  
+  // When the user clicks on <span> (x), close the modal
+  span.onclick = function() { 
+    modal.style.display = "none";
+  }
+  function myFunction1() {
+  var x = document.getElementById("myDIV1");
+  if (x.style.display === "none") {
+    x.style.display = "block";
+  } else {
+    x.style.display = "none";
+  }
+}
+</script>
+<script>
+  // Get the modal
+  var modal = document.getElementById("myModal");
+  
+  // Get the image and insert it inside the modal - use its "alt" text as a caption
+  var img = document.getElementById("myImg3");
+  var modalImg = document.getElementById("img01");
+  var captionText = document.getElementById("caption");
+  img.onclick = function(){
+    modal.style.display = "block";
+    modalImg.src = this.src;
+    captionText.innerHTML = this.alt;
+  }
+  
+  // Get the <span> element that closes the modal
+  var span = document.getElementsByClassName("close")[0];
+  
+  // When the user clicks on <span> (x), close the modal
+  span.onclick = function() { 
+    modal.style.display = "none";
+  }
+  function myFunction1() {
+  var x = document.getElementById("myDIV1");
+  if (x.style.display === "none") {
+    x.style.display = "block";
+  } else {
+    x.style.display = "none";
+  }
+}
+</script>
+
+  <script>
+    // fixed navbar padding အတွက် (သင့် navbar အကယ်၍ fixed ဖြစ်လျှင်)
+    (function () {
+      const nav = document.querySelector('.navbar');
+      if (nav && getComputedStyle(nav).position === 'fixed') {
+        document.documentElement.style.scrollPaddingTop = nav.offsetHeight + 'px';
+      }
+    })();
+  </script>
+</body>
+</html>

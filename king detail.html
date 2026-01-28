@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ရိုမူလပ်‌ — ရိုမ်ရဲ ကြီးမင်းများ</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+</head>
+<style>
+  
+#myImg, #myImg2, #myImg3 {
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#myImg:hover, #myImg2:hover, #myImg3:hover {opacity: 0.7;}
+
+    /* The Modal (background) */
+.modal {
+  display: none; /* Hidden by default */
+  position: fixed; /* Stay in place */
+  z-index: 1; /* Sit on top */
+  padding-top: 100px; /* Location of the box */
+  left: 0;
+  top: 0;
+  width: 100%; /* Full width */
+  height: 100%; /* Full height */
+  overflow: auto; /* Enable scroll if needed */
+  background-color: rgb(0,0,0); /* Fallback color */
+  background-color: rgba(0,0,0,0.9); /* Black w/ opacity */
+}
+
+/* Modal Content (image) */
+.modal-content {
+  margin: auto;
+  display: block;
+  width: 80%;
+  max-width: 350px;
+}
+
+/* Caption of Modal Image */
+#caption {
+  margin: auto;
+  display: block;
+  width: 80%;
+  max-width: 700px;
+  text-align: center;
+  color: #ccc;
+  padding: 10px 0;
+  height: 150px;
+}
+
+/* Add Animation */
+.modal-content, #caption {  
+  -webkit-animation-name: zoom;
+  -webkit-animation-duration: 0.6s;
+  animation-name: zoom;
+  animation-duration: 0.6s;
+}
+
+@-webkit-keyframes zoom {
+  from {-webkit-transform:scale(0)} 
+  to {-webkit-transform:scale(1)}
+}
+
+@keyframes zoom {
+  from {transform:scale(0)} 
+  to {transform:scale(1)}
+}
+
+/* The Close Button */
+.close {
+  position: absolute;
+  top: 100px;
+  right: 35px;
+  color: #f1f1f1;
+  font-size: 40px;
+  font-weight: bold;
+  transition: 0.3s; 
+}
+
+.close:hover,
+.close:focus {
+  color: #bbb;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.content-box {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    line-height: 1.7;
+}
+</style>
+<body>
+  <!-- Top navbar (သင့် site နဲ့ ကိုက်စေရန် index.html ကို link) -->
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">Rome <i class="fa-solid fa-building-columns"></i></h1>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#kings" style="color: #ffd27f;">Kings</a></li>
+        <li><a href="index.html#buildings">Buildings</a></li>
+        <li><a href="index.html#foods">Foods</a></li>
+        <li><a href="./exercise.html">Exercise</a></li>
+        <li><a href="./objective.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero hero-small" style="background-image: url('../The\ Roman\ Monarchy\ Period.avif');">
+    <div class="hero-text">
+      <h2>ရောမခေါင်းဆောင်များ</h2>
+      <p>ရောမခေါင်းဆောင်များ၏ သမိုင်ကြောင်း၊ ထူးခြားသော အရည်အသွေးများနှင့် ကမ္ဘာ့သမိုင်းအပေါ် ၎င်းတို့၏ ကြီးမားသော သက်ရောက်မှုများကို အဓိကထား၍တင်ဆက်ပြသပေးပါမည်။</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <!-- Back link -->
+    <div class="breadcrumb">
+      <a href="index.html" class="back-btn"><i class="fa-solid fa-arrow-left"></i> နောက်သို့ </a>
+    </div>
+
+    <!-- Detail card: image + summary -->
+    <section class="detail-card ">
+        
+        <h2 class="title">ရောမြူးလပ်စ်(Romulus)</h2>
+        <div class="underline">
+          <img src="../kanote_line_under_text.png" alt="" class="kanote">
+        </div>
+      <div class="container">
+
+        <div class="row">
+      <div class="col-12 col-md-6 king-title">
+        <img id="myImg" src="../romulus.jpg" class="king-img" alt="Romulus">
+        <p><b>"နန်းစံကာလ"</b> <br> (ဘီစီ ၇၅၃ - ဘီစီ ၇၁၆)</p>
+      </div>
+
+      <div class="col-12 col-md-6">
+        
+        <div class="content-box">
+            <p>
+                 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <b>ရောမြူးလပ်စ်</b> သည် ရောမမြို့၏ <b>ပထမဆုံးဘုရင်</b> အဖြစ် ကျော်ကြားသူဖြစ်ပြီး 
+                ရောမနိုင်ငံတော်ကို တည်ထောင်သူတစ်ဦးလည်း ဖြစ်သည်။
+            </p>
+
+            <h3>နောက်ကြောင်းရာဇဝင်</h3>
+            <ul>
+                <li><b>ရောမြူးလပ်စ်</b>နှင့် ရမ်မပ်စ်သည် ကလေးဘဝကတည်းကပင် စွန့်ပစ်ခံရပြီး ဝံပုလွေမကြီး၏ ကျွေးမွေးစောင့်ရှောက်ခြင်းခံရကာ ကြီးပြင်းလာခဲ့သည်။</li>
+                <li>နောက်ပိုင်းတွင် အကြောင်းအမျိုးမျိုးကြောင့် ညီအစ်ကိုအချင်းချင်းကြားတွင် အငြင်းပွားမှုများလာကာ <b>ရောမြူးလပ်စ်</b> က ရမ်မပ်စ်ကို သတ်လိုက်ပြီးနောက် <b>ရောမြူးလပ်စ်</b> သည် အစ်ကိုအမည်ဖြင့်မြို့ကို ရောမဟုအမည်ပေးကာ ရောမ၏ ပထမဆုံးဘုရင်ဖြစ်လာသည်။</li>
+            </ul>
+
+            <h3>အောင်ပွဲရလဒ်</h3>
+            <p>
+                 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ရောမြူးလပ်စ်‌သေဆုံးပြီးနောက် နတ်ဘုရား <b>Quirinus (ခွီရီးနပ်စ်)</b> ဖြစ်သွားသည်ဟု တိုင်းသူပြည်သားများက ယုံကြည်ပြီး  စစ်ပွဲ၊ ရောမလူထုနဲ့ ရောမနိုင်ငံတော်ကို စောင့်ရှောက်တဲ့ နတ်ဘုရားအဖြစ် ကိုးကွယ်ပူဇော်ခဲ့ကြပါတယ်။
+            </p>
+        </div>
+      </div>
+        </div>
+      </div>
+      
+      <section class="detail-extra">
+        <h3>အမွေအနှစ် (Legacy)</h3>
+        <br><br>
+        <p>
+        ရောမြူးလပ်စ်သည် ‌ရောမရဲ့ စတင်တည်ထောင်ရေးကို ကိုယ်စားပြုသည်။ ယနေ့ထိ မျိုးစုံသော ဇာတ်လမ်းများ၊ ပြတင်းပေါက် အမှတ်တရပွဲများနှင့် နောက်ထပ်စာတမ်းများတွင်
+        သူ့အကြောင်းကို ဖော်ပြချက်များ တွေ့ရသည်။ ရောမြူးလပ်စ်၏ အမည်နှင့် ပုံရိပ်သည် ရောမမြို့၏ သင်္ကေတတစ်ခုဖြစ်လာသည်။
+        </p>
+      </section>
+
+    </section>
+    
+    <section class="detail-card ">
+        
+        <h2 class="title">ဂျတ်စတီနီယန်(Justinian The Great)</h2>
+        <div class="underline">
+          <img src="../kanote_line_under_text.png" alt="" class="kanote">
+        </div>
+      <div class="container">
+
+        <div class="row">
+      <div class="col-12 col-md-6 king-title">
+        <img id="myImg2" src="../justinian.jpg" class="king-img" alt="Justinian">
+        <p><b>"နန်းစံကာလ"</b> <br> (အေဒီ ၅၂၇ - အေဒီ ၅၆၅)</p>
+      </div>
+
+      <div class="col-12 col-md-6">
+        
+        <div class="content-box">
+            <p>
+                 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
+            </p>
+
+            <h3>နောက်ကြောင်းရာဇဝင်</h3>
+            <ul>
+                <li>တောင်သူလယ်သမား မျိုးရိုးမှ ဆင်းသက်လာပြီး၊ ဘိုင်ဇန်တိုင်း စစ်တပ်မှ ခေါင်းဆောင်ဖြစ်လာသူ <b>ဦးလေးဖြစ်သူ Justin I</b>က မွေးစားခဲ့ခြင်းကြောင့် နိုင်ငံရေးလောကသို့ ဝင်ရောက်လာခဲ့သည်။</li>
+            </ul>
+
+            <h3>အောင်ပွဲရလဒ်</h3>
+            <p>
+                 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <b>ဂျတ်စတီနီယန်</b>၏ အကြီးမားဆုံးသော အောင်မြင်မှုမှာ <b>ရှေးဟောင်းရောမဥပဒေ</b>များကို စနစ်တကျ ပြန်လည်စုစည်းခဲ့ခြင်းဖြစ်သည်။ ဂျတ်စတီနီယန်မင်းလက်ထက်တွင်  ရောမနိုင်ငံ၌ <b>ပြဌာန်းခဲ့သော ဥပဒေများ</b>ကိုလည်းကောင်း၊ <b>ထုတ်ပြန်ခဲ့သမျှသော အမိန့်တော်များ</b>ကိုလည်းကောင်း ပေါင်းစည်းခဲ့သည်။ ဤဥပဒေသည် ရှုပ်ထွေးနေသော ရောမဥပဒေများကို ရှင်းလင်းပြတ်သားသော ပုံစံဖြင့် စုစည်းပေးခဲ့သည်။ ထိုဥပဒေကို <b>ဂျတ်စတီနီယန် ကိုဓဥပဒေ (Justinian's Code)</b> ဟုခေါ်သည်။</p>
+            </p>
+        </div>
+      </div>
+        </div>
+      </div>
+      
+      <section class="detail-extra">
+        <h3>အမွေအနှစ် (Legacy)</h3>
+        <br><br>
+        <p><b>ဂျတ်စတီနီယန်(Justinian The Great)</b>သည်  <b>မြို့ပြဥပဒေ ပေါင်းချုပ်</b> ကို ပြုစုစေခဲ့သည်။ ၎င်းသည် <b>ရှေးဟောင်းရောမဥပဒေ</b> ၏ အနှစ်ချုပ်ဖြစ်ပြီး၊ ယနေ့ခေတ် ဥရောပတိုက်ရှိ <b>ဥပဒေစနစ်များ၏ အခြေခံ</b> ဖြစ်သည်။အင်ပါယာကို ပြန်လည်ထူထောင်နိုင်ရန် ရည်မှန်းချက်ဖြင့် စစ်သူကြီး <b>Belisarius(ဘယ်လီဆာရီယပ်စ်)</b> ကို အသုံးပြုကာ အီတလီ နှင့် မြောက်အာဖရိက နယ်မြေများကို ပြန်လည်သိမ်းပိုက်ခဲ့သည်။</p>
+      </section>
+    </section>
+
+    <section class="detail-card ">
+        
+        <h2 class="title">ဩဂတ်စတပ်(Augustus)</h2>
+        <div class="underline">
+          <img src="../kanote_line_under_text.png" alt="" class="kanote">
+        </div>
+      <div class="container">
+
+        <div class="row">
+      <div class="col-12 col-md-6 king-title">
+        <img id="myImg3" src="../augustus.jpg" class="king-img" alt="Augustus">
+        <p><b>"နန်းစံကာလ"</b> <br> (ဘီစီ ၂၇ - အေဒီ ၁၄)</p>
+      </div>
+
+      <div class="col-12 col-md-6">
+        
+        <div class="content-box">
+            <p>
+                 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ရောမအင်ပါယာကိုစတင်တည်ထောင်ခဲ့ပြီး ပထဆုံးဧကရာဇ်ဖြစ်လာသည်။ သူသည် ရောမနိုင်ငံတော်ကို တည်ငြိမ်အောင်ပြုလုပ်နိုင်ခဲ့သည်။ <b>Pax Romana (ရောမငြိမ်းချမ်းရေး)</b> ခေတ်ကို စတင်ပေးခဲ့ပြီး နှစ်ပေါင်း ၂၀၀ အထိတိုင်အောင် ငြိမ်းချမ်းခဲ့သည်။
+            </p>
+
+            <h3>နောက်ကြောင်းရာဇဝင်</h3>
+            <ul>
+                <li>စစ်ခေါင်းဆောင် <b>Julius Caesar (ဆီဇာ)</b> ၏ တူမသား ဖြစ်ပြီး Caesar (ဆီဇာ) လုပ်ကြံခံရပြီးနောက် အမွေခံ အဖြစ် သတ်မှတ်ခြင်း ခံရသည်။</li>
+                <li>နာမည်ကျော် စစ်သူကြီး <b>Mark Antony(မာ့ခ် အန်တိုနီ)</b> အပါအဝင် ပြိုင်ဘက်အားလုံးကို ရင်ဆိုင်ကာ ရောမအင်ပါယာရဲ့ ပထမဆုံးသော ဧကရာဇ်မင်း ဖြစ်လာသည်။</li>
+            </ul>
+
+            <h3>အောင်ပွဲရလဒ်</h3>
+            <p>
+                 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <b>ဩဂတ်စတပ်(Augustus)</b> မင်းလက်ထက်တွင် ရောမမြို့သည် အလွန်လှပ တင့်တယ်ခဲ့သည်။ <b>ဩဂတ်စတပ်(Augustus)</b> သည် ရောမသမ္မတနိုင်ငံကို အဆုံးသတ်စေပြီး <b>ရောမအင်ပါယာခေတ်</b> ကို တည်ထောင်ကာ <b>နှစ်ပေါင်း ၂၀၀ ကြာသည့် ငြိမ်းချမ်းရေးခေတ်</b> ကို စတင်နိုင်ခဲ့သည်။ ပြည်တွင်းစစ်မီးများ ငြိမ်းခဲ့ပြီး ကုန်သွယ်ရေး၊ စီးပွားရေးနှင့် ယဉ်ကျေးမှုများ တိုးတက်လာခဲ့သည်။ </p>
+            </p>
+        </div>
+      </div>
+        </div>
+      </div>
+      
+      <section class="detail-extra">
+        <h3>အမွေအနှစ် (Legacy)</h3>
+        <br><br>
+        <p><b>ဩဂတ်စတပ်(Augustus)</b>သည်  မိမိကိုယ်ကို အာဏာရှင်အဖြစ် မဖော်ပြဘဲ ရောမနိုင်ငံတော်ကို ကယ်တင်သူနှင့် ‌အေးချမ်းသာယာမှုကို ထိန်းသိမ်းသူ အဖြစ် ပုံဖော်ခဲ့သည်။သူသည် ဒင်္ဂါးပြားများ၊ အဆောက်အဦများနှင့် စာပေများကို အသုံးပြုကာ  ၎င်း၏ပုံရိပ်ကို  အမြဲတမ်းကောင်းမွန်နေအောင် စနစ်တကျ ထိန်းသိမ်းခဲ့သည်။</p>
+      </section>
+    </section>
+
+    <!-- Legacy -->
+  </main>
+
+  <footer>
+    <p>© 2025 Rome Website | Made by Mg Phyo Thura Tun (Kan Zun Ahin Private High School, Myeik)</p>
+  </footer>
+
+  
+<div id="myModal" class="modal">
+  <span class="close">&times;</span>
+  <img class="modal-content" id="img01">
+  <div id="caption"></div>
+</div>  
+
+  
+<script>
+// Get the modal
+var modal = document.getElementById("myModal");
+
+// Get the image and insert it inside the modal - use its "alt" text as a caption
+var img = document.getElementById("myImg");
+var modalImg = document.getElementById("img01");
+var captionText = document.getElementById("caption");
+img.onclick = function(){
+  modal.style.display = "block";
+  modalImg.src = this.src;
+  captionText.innerHTML = this.alt;
+}
+
+// Get the <span> element that closes the modal
+var span = document.getElementsByClassName("close")[0];
+
+// When the user clicks on <span> (x), close the modal
+span.onclick = function() { 
+  modal.style.display = "none";
+}
+</script>
+
+
+<script>
+  // Get the modal
+  var modal = document.getElementById("myModal");
+  
+  // Get the image and insert it inside the modal - use its "alt" text as a caption
+  var img = document.getElementById("myImg2");
+  var modalImg = document.getElementById("img01");
+  var captionText = document.getElementById("caption");
+  img.onclick = function(){
+    modal.style.display = "block";
+    modalImg.src = this.src;
+    captionText.innerHTML = this.alt;
+  }
+  
+  // Get the <span> element that closes the modal
+  var span = document.getElementsByClassName("close")[0];
+  
+  // When the user clicks on <span> (x), close the modal
+  span.onclick = function() { 
+    modal.style.display = "none";
+  }
+  function myFunction1() {
+  var x = document.getElementById("myDIV1");
+  if (x.style.display === "none") {
+    x.style.display = "block";
+  } else {
+    x.style.display = "none";
+  }
+}
+</script>
+<script>
+  // Get the modal
+  var modal = document.getElementById("myModal");
+  
+  // Get the image and insert it inside the modal - use its "alt" text as a caption
+  var img = document.getElementById("myImg3");
+  var modalImg = document.getElementById("img01");
+  var captionText = document.getElementById("caption");
+  img.onclick = function(){
+    modal.style.display = "block";
+    modalImg.src = this.src;
+    captionText.innerHTML = this.alt;
+  }
+  
+  // Get the <span> element that closes the modal
+  var span = document.getElementsByClassName("close")[0];
+  
+  // When the user clicks on <span> (x), close the modal
+  span.onclick = function() { 
+    modal.style.display = "none";
+  }
+  function myFunction1() {
+  var x = document.getElementById("myDIV1");
+  if (x.style.display === "none") {
+    x.style.display = "block";
+  } else {
+    x.style.display = "none";
+  }
+}
+</script>
+
+  <script>
+    // fixed navbar padding အတွက် (သင့် navbar အကယ်၍ fixed ဖြစ်လျှင်)
+    (function () {
+      const nav = document.querySelector('.navbar');
+      if (nav && getComputedStyle(nav).position === 'fixed') {
+        document.documentElement.style.scrollPaddingTop = nav.offsetHeight + 'px';
+      }
+    })();
+  </script>
+</body>
+</html>

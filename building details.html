@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Roman Buildings</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+</head>
+<style>
+  
+#myImg, #myImg2 {
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#myImg:hover, #myImg2:hover {opacity: 0.7;}
+
+    /* The Modal (background) */
+.modal {
+  display: none; /* Hidden by default */
+  position: fixed; /* Stay in place */
+  z-index: 1; /* Sit on top */
+  padding-top: 100px; /* Location of the box */
+  left: 0;
+  top: 0;
+  width: 100%; /* Full width */
+  height: 100%; /* Full height */
+  overflow: auto; /* Enable scroll if needed */
+  background-color: rgb(0,0,0); /* Fallback color */
+  background-color: rgba(0,0,0,0.9); /* Black w/ opacity */
+}
+
+/* Modal Content (image) */
+.modal-content {
+  margin: auto;
+  display: block;
+  width: 80%;
+  max-width: 350px;
+}
+
+/* Caption of Modal Image */
+#caption {
+  margin: auto;
+  display: block;
+  width: 80%;
+  max-width: 700px;
+  text-align: center;
+  color: #ccc;
+  padding: 10px 0;
+  height: 150px;
+}
+
+/* Add Animation */
+.modal-content, #caption {  
+  -webkit-animation-name: zoom;
+  -webkit-animation-duration: 0.6s;
+  animation-name: zoom;
+  animation-duration: 0.6s;
+}
+
+@-webkit-keyframes zoom {
+  from {-webkit-transform:scale(0)} 
+  to {-webkit-transform:scale(1)}
+}
+
+@keyframes zoom {
+  from {transform:scale(0)} 
+  to {transform:scale(1)}
+}
+
+/* The Close Button */
+.close {
+  position: absolute;
+  top: 100px;
+  right: 35px;
+  color: #f1f1f1;
+  font-size: 40px;
+  font-weight: bold;
+  transition: 0.3s; 
+}
+
+.close:hover,
+.close:focus {
+  color: #bbb;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.content-box {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    line-height: 1.7;
+}
+</style>
+<body>
+  <!-- Top navbar (သင့် site နဲ့ ကိုက်စေရန် index.html ကို link) -->
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">Rome <i class="fa-solid fa-building-columns"></i></h1>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#kings">Kings</a></li>
+        <li><a href="index.html#buildings" style="color: #ffd27f;">Buildings</a></li>
+        <li><a href="index.html#foods">Foods</a></li>
+        <li><a href="./exercise.html">Exercise</a></li>
+        <li><a href="./objective.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero hero-small" style="background-image: url('../Roman-Forum-ruins.jpg');">
+    <div class="hero-text">
+      <h2>ရောမရှိအဆောက်အဦးများ</h2>
+      <p>ရောမမြို့၏ ဗိသုကာအနုပညာလက်ရာများသည် ယနေ့ခေတ်တိုင်အောင် ရောမ၏အမွေအနှစ်များအဖြစ် ကမ္ဘာတစ်ဝန်းတွင် ထွန်းကားလျက်ရှိသည်။</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <!-- Back link -->
+    <div class="breadcrumb">
+      <a href="index.html" class="back-btn"><i class="fa-solid fa-arrow-left"></i> နောက်သို့ </a>
+    </div>
+
+    <!-- Detail card: image + summary -->
+    <section class="detail-card ">
+        
+        <h2 class="title">ကိုလိုစီယမ်(Colosseum)</h2>
+        <div class="underline">
+          <img src="../kanote_line_under_text.png" alt="" class="kanote">
+        </div>
+      <div class="container">
+
+        <div class="row">
+          <div class="col-12 col-md-6 building-title">
+            <img id="myImg" src="../Rome_Colosseum.jpg" width="800px" class="building-img" alt="Colosseum">
+            <p><b>"တည်ဆောက်ချိန်"</b> <br> (အေဒီ ၇၀ - အေဒီ ၈၀)</p>
+        </div>
+
+        <div class="col-12 col-md-6">
+        
+          <div class="content-box">
+            <p>
+                 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <b>ကိုလိုဆီယမ်(Colosseum)</b> သည် ရောမမြို့ရဲ့ အထင်ရှားဆုံး ရှေးဟောင်းအဆောက်အအုံဖြစ်ပြီး၊ ကမ္ဘာပေါ်မှာ အကြီးမားဆုံးသော <b>ရှေးဟောင်း ပြင်ပပွဲကြည့်စင်</b> တစ်ခုလည်း ဖြစ်ပါသည်။ ၎င်းကို <b>ဖလေဗီယန် ပွဲကြည့်စင် (Flavian)</b> လို့လည်း ခေါ်ဆိုကြပါတယ်။
+            </p>
+
+            <h3>တည်နေရာ</h3>
+            <ul>
+                <li>ရောမမြို့ (အီတလီနိုင်ငံ)</li>
+            </ul>
+
+            <h3>တည်ဆောက်သူများ</h3>
+            <ul>
+                <li>ဧကရာဇ် <b>ဗက်စ်ပေဆီယန် (Vespasian)</b> လက်ထက်တွင် စတင်ခဲ့ပြီး၊ သားတော် <b>တိုက်တပ်စ် (Titus)</b> လက်ထက်တွင် ဖွင့်လှစ်ခဲ့သည်။ <b>(ဖလေဗီယန် မင်းဆက်)</b></li>
+            </ul>
+
+            <h3>ထူးခြားချက်</h3>
+            <ul>
+                <li>ပွဲကြည့်ပရိသတ် ၅၀,၀၀၀  ခန့် ဝင်ဆံ့သည်။</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    
+    <section class="detail-card ">
+        
+      <h2 class="title">ပန်သီယွန်(Pantheon)</h2>
+      <div class="underline">
+        <img src="../kanote_line_under_text.png" alt="" class="kanote">
+      </div>
+    <div class="container">
+
+      <div class="row">
+        <div class="col-12 col-md-6 building-title">
+          <img id="myImg2" src="../pantheon ppt.png" width="800px" class="building-img" alt="Pantheon">
+          <p><b>"တည်ဆောက်ချိန်"</b> <br> (အေဒီ ၇၀ - အေဒီ ၈၀)</p>
+      </div>
+
+      <div class="col-12 col-md-6">
+      
+        <div class="content-box">
+          <p>
+               &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <b>ပန်သီယွန် (Pantheon)</b> သည် ရောမမြို့တွင်ရှိသော အကောင်းဆုံး ထိန်းသိမ်းထားနိုင်သည့် ရှေးဟောင်းအဆောက်အအုံတွေထဲက တစ်ခု ဖြစ်ပြီး၊ ၎င်းရဲ့ ဗိသုကာလက်ရာကြောင့် ထင်ရှားပါသည်။
+          </p>
+
+          <h3>တည်နေရာ</h3>
+          <ul>
+              <li>ရောမမြို့ (အီတလီနိုင်ငံ)</li>
+          </ul>
+
+          <h3>တည်ဆောက်သူများ</h3>
+          <ul>
+              <li>ဧကရာဇ် <b>ဟာဒရီယန် (Hadrian)</b> လက်ထက်တွင် အေဒီ ၁၂၆ ခုနှစ် ဝန်းကျင်၌ ပြန်လည်တည်ဆောက်ပြီးစီးခဲ့သည်။</li>
+          </ul>
+
+          <h3>ထူးခြားချက်</h3>
+          <ul>
+              <li>၎င်း၏ ကွန်ကရစ် အမိုးခုံး (Dome) သည် ဗိသုကာပညာ၏ အံ့ဖွယ်ရာတစ်ခုဖြစ်သည်။ ၎င်းသည် ရာစုနှစ်ပေါင်း တစ်ဆယ့်သုံးနှစ် (၁,၃၀၀) ကျော်ကြာအောင် ကမ္ဘာပေါ်ရှိ အကြီးဆုံးသော အားမခံသော အမိုးခုံး (Unreinforced Concrete Dome) အဖြစ် တည်ရှိခဲ့သည်။</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <section class="detail-card ">
+        
+    <h2 class="title">ဘာဆီလီကာ(Basilica)</h2>
+    <div class="underline">
+      <img src="../kanote_line_under_text.png" alt="" class="kanote">
+    </div>
+  <div class="container">
+
+    <div class="row">
+      <div class="col-12 col-md-6 building-title">
+        <img id="myImg3" src="../Petersdom_von_Engelsburg_gesehen_crop.jpg" width="800px" class="building-img" alt="Basilica">
+        <p><b>"တည်ဆောက်ချိန်"</b> <br> (အေဒီ ၇၀ - အေဒီ ၈၀)</p>
+    </div>
+
+    <div class="col-12 col-md-6">
+    
+      <div class="content-box">
+        <p>
+             &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; <b>Basilica (ဘာဆီလီကာ)</b> ဆိုတာ ရှေးဟောင်းရောမခေတ်က စတင်ခဲ့တဲ့ <b>ဗိသုကာပုံစံ (Architectural Form)</b> တစ်မျိုးဖြစ်ပြီး၊ နောက်ပိုင်းမှာ ခရစ်ယာန်ဘုရားရှိခိုးကျောင်းတွေအတွက် အရေးအကြီးဆုံး ပုံစံတစ်ခု ဖြစ်လာခဲ့ပါတယ်။
+        </p>
+
+        <h3>တည်နေရာ</h3>
+        <ul>
+            <li>ရောမမြို့ (အီတလီနိုင်ငံ)</li>
+        </ul>
+
+        <h3>တည်ဆောက်သူများ</h3>
+        <ul>
+            <li>ဧကရာဇ် <b>ဟာဒရီယန် (Hadrian)</b> လက်ထက်တွင် အေဒီ ၁၂၆ ခုနှစ် ဝန်းကျင်၌ ပြန်လည်တည်ဆောက်ပြီးစီးခဲ့သည်။</li>
+        </ul>
+
+        <h3>ထူးခြားချက်</h3>
+        <ul>
+            
+          <li>Basilica သည် မူလက ရှေးဟောင်းရောမ တရားရုံး (Law Court) နှင့် အများပြည်သူသုံး ခန်းမဆောင် အဖြစ် အသုံးပြုခဲ့သော်လည်း၊ နောက်ပိုင်းတွင် ခရစ်ယာန်ဘုရားရှိခိုးကျောင်းများ၏ ဗိသုကာပုံစံ အခြေခံအုတ်မြစ် ဖြစ်လာခဲ့သည်။</li>
+        
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- Legacy -->
+  </main>
+
+  <footer>
+    <p>© 2025 Rome Website | Made by Mg Phyo Thura Tun (Kan Zun Ahin Private High School, Myeik)</p>
+  </footer>
+
+  
+<div id="myModal" class="modal">
+  <span class="close">&times;</span>
+  <img class="modal-content" id="img01">
+  <div id="caption"></div>
+</div>  
+
+  
+<script>
+// Get the modal
+var modal = document.getElementById("myModal");
+
+// Get the image and insert it inside the modal - use its "alt" text as a caption
+var img = document.getElementById("myImg");
+var modalImg = document.getElementById("img01");
+var captionText = document.getElementById("caption");
+img.onclick = function(){
+  modal.style.display = "block";
+  modalImg.src = this.src;
+  captionText.innerHTML = this.alt;
+}
+
+// Get the <span> element that closes the modal
+var span = document.getElementsByClassName("close")[0];
+
+// When the user clicks on <span> (x), close the modal
+span.onclick = function() { 
+  modal.style.display = "none";
+}
+</script>
+
+
+<script>
+  // Get the modal
+  var modal = document.getElementById("myModal");
+  
+  // Get the image and insert it inside the modal - use its "alt" text as a caption
+  var img = document.getElementById("myImg2");
+  var modalImg = document.getElementById("img01");
+  var captionText = document.getElementById("caption");
+  img.onclick = function(){
+    modal.style.display = "block";
+    modalImg.src = this.src;
+    captionText.innerHTML = this.alt;
+  }
+  
+  // Get the <span> element that closes the modal
+  var span = document.getElementsByClassName("close")[0];
+  
+  // When the user clicks on <span> (x), close the modal
+  span.onclick = function() { 
+    modal.style.display = "none";
+  }
+  function myFunction1() {
+  var x = document.getElementById("myDIV1");
+  if (x.style.display === "none") {
+    x.style.display = "block";
+  } else {
+    x.style.display = "none";
+  }
+}
+</script>
+<script>
+  // Get the modal
+  var modal = document.getElementById("myModal");
+  
+  // Get the image and insert it inside the modal - use its "alt" text as a caption
+  var img = document.getElementById("myImg3");
+  var modalImg = document.getElementById("img01");
+  var captionText = document.getElementById("caption");
+  img.onclick = function(){
+    modal.style.display = "block";
+    modalImg.src = this.src;
+    captionText.innerHTML = this.alt;
+  }
+  
+  // Get the <span> element that closes the modal
+  var span = document.getElementsByClassName("close")[0];
+  
+  // When the user clicks on <span> (x), close the modal
+  span.onclick = function() { 
+    modal.style.display = "none";
+  }
+  function myFunction1() {
+  var x = document.getElementById("myDIV1");
+  if (x.style.display === "none") {
+    x.style.display = "block";
+  } else {
+    x.style.display = "none";
+  }
+}
+</script>
+
+  <script>
+    // fixed navbar padding အတွက် (သင့် navbar အကယ်၍ fixed ဖြစ်လျှင်)
+    (function () {
+      const nav = document.querySelector('.navbar');
+      if (nav && getComputedStyle(nav).position === 'fixed') {
+        document.documentElement.style.scrollPaddingTop = nav.offsetHeight + 'px';
+      }
+    })();
+  </script>
+</body>
+</html>
